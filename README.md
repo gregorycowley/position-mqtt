@@ -2,22 +2,33 @@
 
 iPhone app for CCA Room 140. It hears the four Kontakt beacons, picks the zone you are standing in, and publishes that zone to the room broker at `pi02zigbee.lan`.
 
-The app needs **iOS 17** and a Mac with **Xcode** to install. An iPhone cannot install it from the GitHub download alone.
+Install the test version with **TestFlight**. You do not need a Mac or Xcode. The phone needs **iOS 17** or later.
 
-## Put it on your phone
+The instructor sends a TestFlight invitation by email, or a link. Open that on the iPhone.
 
-1. Install Xcode from the Mac App Store.
-2. Clone this repo and open `position-mqtt.xcodeproj`.
-3. Plug in your iPhone and tap Trust on the phone.
-4. In Xcode, select the **position-mqtt** target, open **Signing & Capabilities**, and choose your Apple ID under Team. Xcode will create a free personal team if you sign in with an Apple ID.
-5. If Xcode says the bundle id is unavailable, change it to `com.<yourname>.positionMqtt`.
-6. Choose your iPhone as the run destination and press Run.
-7. On the phone, if iOS blocks the app: **Settings → General → VPN & Device Management**, and trust your developer certificate.
-8. Allow **Location** and **Local Network**.
-9. Join the room Wi-Fi, the same network as `pi02zigbee.lan`.
-10. Copy **Settings → General → About → Wi-Fi Address**, paste it into the app, and tap **Use this MAC**. The broker uses that address to tell the phones apart. iOS does not let the app read it.
+## Install TestFlight
 
-A free Apple ID install lasts about 7 days. Run it from Xcode again to renew.
+1. On the iPhone, open the App Store.
+2. Search for **TestFlight**.
+3. Install the app published by Apple.
+4. Open TestFlight. Sign in with your Apple ID if it asks.
+
+## Install the test version
+
+1. On the iPhone, open the instructor’s email or link.
+2. Tap **View in TestFlight**.
+3. Tap **Accept**, then **Install** next to **Position MQTT**.
+4. When it finishes, open **Position MQTT** from the home screen.
+
+If TestFlight says the build is not available, wait until the instructor turns the test on, then pull down to refresh.
+
+A test build expires after 90 days. When a newer build is ready, TestFlight shows **Update**. Install that.
+
+## On first launch
+
+1. Allow **Location** and **Local Network**.
+2. Join the room Wi-Fi, the same network as `pi02zigbee.lan`.
+3. Copy **Settings → General → About → Wi-Fi Address**, paste it into the app, and tap **Use this MAC**. The broker uses that address to tell the phones apart. iOS does not let the app read it.
 
 ## What it sends
 
